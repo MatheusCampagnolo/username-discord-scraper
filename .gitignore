@@ -1,0 +1,27 @@
+# Ambiente Virtual Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.env/
+
+# Configurações de API sensíveis (Credentials, Tokens, Keys)
+.env
+.env.prod
+.env.dev
+
+# Arquivos gerados pelo sistema ou IDE
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Output gerado pelo próprio Scraper (lista de nicks que o user achou)
+available.txt
+nomes_validos.txt
+*.txt
+
+# Exceções (Para o repositório possuir arquivos cruciais de setup)
+!.env.example
+!requirements.txt
