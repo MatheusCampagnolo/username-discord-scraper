@@ -40,7 +40,7 @@ O verificador não trabalha com dados de bot, mas sim emulando a tentativa verda
 5. Irá abrir um pop-up te pedindo qual Nickname você quer aderir. Escreva _qualquer coisa_ temporária e aleatória nesse campo e clique fora (Apenas para fazer o discord checar sem que você precise confirmar).
 6. Olhe na Aba de REDE que você abriu na Direita. Repare num request Vermelho ou Verde apontando ao diretório `pomelo-attempt`.
 7. Clique neste request `pomelo-attempt` ➡️ Procure pela janela direita a guia de **Cabeçalhos de Requisição (Request Headers)** ➡️ Ache o campo entitulado `Authorization:`
-8. Aquele conjunto bizarro de letrinhas sem sentido é o seu *Token*. Copie e cole inteiramente lá no seu aquivo `.env`, sem aspas ou espaços inúteis.
+8. O conjunto de caracteres é o seu *Token*. Copie e cole inteiramente no arquivo `.env`, após `DISCORD_TOKEN=`, entre aspas duplas `" "`, sem espaços ou caracteres extras.
 
 ## 🛠️ Modos de Utilização
 
@@ -60,7 +60,7 @@ O script ainda permite buscas em massa via Linha de Comando de uma vez sem abrir
 | `--count` | `-c` | Números ou rodadas de nicks o gerador testará (`0` para infinito) | `-c 100` (Verificará 100 palavras) | `10` |
 | `--delay` | `-d` | Segundos para a pausa mandatória entre 1 requisição. O valor varia naturalmente nos bastidores (+0.2~0.8).| `-d 2.5` | `2.0` |
 | `--type`  | `-t` | Que tipo alfabeto o gerador fará: `alpha` letras ABC, `alnum` Letras+Números, `custom` Letras, Números, Ponto `.` e Underline `_` | `-t alpha` | `alnum` |
-| `--output` | `-o` | Para qual arquivo `.txt` os Nomes vitoriosos deverão salvar.| `-o validos.txt` | `available.txt` |
+| `--output` | `-o` | Para qual arquivo `.txt` os nomes disponiveis serão salvos.| `-o validos.txt` | `available.txt` |
 
 
 ### 📚 Exemplos de Comandos:
@@ -76,4 +76,4 @@ python main.py --length 3 --count 50 --type alpha --delay 3.5
 ```
 
 ## ✅ Licença
-Software Livre (MIT) para usos pedagógicos de webscraping.
+[MIT](LICENSE) para usos pedagógicos de webscraping.
